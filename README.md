@@ -2,9 +2,9 @@
 
 My first text-to-speech project. It greets you, asks what to say and speaks whatever you type through the macOS `say` command. Type `q` and it says goodbye.
 
-<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""/></p>
+<br/>
 
-## Run it
+<h3><img src="assets/readme/s-run.svg" width="100%" alt="Run it"/></h3>
 
 You need macOS and Python 3. There is nothing to install.
 
@@ -21,6 +21,10 @@ Welcome My Dear Friend To Robo-Speaker Created By CodeWithSalty aka Salman
 ```
 
 Your text goes straight into a shell command, so only type text you trust. Apostrophes will break the line.
+
+<br/>
+
+<h3><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></h3>
 
 <p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python and the macOS say command"/></p>
 
