@@ -1,22 +1,33 @@
+<p align="center"><img src="assets/readme/hero.svg" width="100%" alt="Robo Speaker: type anything, your Mac says it out loud"/></p>
 
-Robo-Speaker is an engaging Python project designed to enhance user interaction through text-to-speech functionality. Created by CodeWithSalty aka Salman, this program provides a simple yet powerful way to convert text input from the user into spoken words using the built-in `say` command on macOS. 
+My first text-to-speech project. It greets you, asks what to say and speaks whatever you type through the macOS `say` command. Type `q` and it says goodbye.
 
-Features:
-- Welcome Message:** Upon starting the program, it greets the user with a friendly welcome message, setting a warm and interactive tone.
-- Continuous Interaction:** The Robo-Speaker continuously prompts the user to input text, which it then converts to speech, providing an immersive experience.
-- Exit Command:** Users can gracefully exit the program by typing 'q', upon which the Robo-Speaker bids them farewell, adding a personal touch.
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""/></p>
 
-Usage:
-1. Run the Script: Execute the Python script to start the Robo-Speaker.
-2. Enter Text: Type any text you want the Robo-Speaker to say and press Enter.
-3. Exit: To exit the program, simply type 'q' and press Enter. The Robo-Speaker will say goodbye and terminate.
+## Run it
 
-This project serves as a great introduction to text-to-speech technology, offering a hands-on experience in building interactive Python applications. Whether for educational purposes or just for fun, the Robo-Speaker is a delightful tool for anyone interested in exploring the capabilities of Python and text-to-speech systems.
+You need macOS and Python 3. There is nothing to install.
 
- How to Run:
-1. Ensure you have Python installed on your macOS.
-2. Clone this repository.
-3. Navigate to the project directory.
-4. Run the script using the command `python robo_speaker.py`.
+```bash
+git clone https://github.com/codewithsalty/RoboSpeaker-MiniProject-python.git
+cd RoboSpeaker-MiniProject-python
+python3 RoboSpeaker.py
+```
 
-Enjoy creating and experimenting with your very own Robo-Speaker!
+```text
+Welcome My Dear Friend To Robo-Speaker Created By CodeWithSalty aka Salman
+-----> : hello world
+-----> : q
+```
+
+Your text goes straight into a shell command, so only type text you trust. Apostrophes will break the line.
+
+<p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python and the macOS say command"/></p>
+
+<br/>
+
+<p align="center"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></p>
+
+<p align="center">
+  <a href="https://github.com/codewithsalty">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/s4lmankhan">LinkedIn</a> &nbsp;·&nbsp; <a href="https://salman-khan.dev">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:codewithsalty@gmail.com">Email</a>
+</p>
